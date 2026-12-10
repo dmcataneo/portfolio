@@ -4,30 +4,63 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
-<title>dmcataneo · Case studies</title>
+<title>dmcataneo · Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#000;color:#fff;font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased;padding:24px}
-.box{width:100%;max-width:420px}
+body{margin:0;background:#000;color:#fff;font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:72px 24px 64px}
 .k{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8c8c8c;font-weight:600}
-h1{font-size:28px;font-weight:600;letter-spacing:-.5px;margin:10px 0 28px}
-a.case{display:flex;justify-content:space-between;align-items:center;gap:16px;border:1px solid #333;border-radius:12px;padding:20px 22px;color:#fff;text-decoration:none;transition:border-color .15s,background .15s}
-a.case:hover{border-color:#fff;background:#0d0d0d}
-a.case b{display:block;font-weight:600}
-a.case span{font-size:13px;color:#8c8c8c}
-svg{flex:none}
+h1{font-size:30px;font-weight:600;letter-spacing:-.5px;margin:10px 0 48px}
+h2{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:#8c8c8c;font-weight:600;margin:44px 0 14px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{position:relative;display:flex;justify-content:space-between;align-items:flex-start;gap:14px;border:1px solid #2e2e2e;border-radius:12px;padding:18px 20px;transition:border-color .15s,background .15s}
+.card:hover{border-color:#fff;background:#0d0d0d}
+.card b{display:block;font-weight:600;margin-bottom:4px}
+.card p{margin:0;font-size:13.5px;color:#9a9a9a;line-height:1.45}
+.card a.main{color:#fff;text-decoration:none}
+.card a.main:after{content:"";position:absolute;inset:0;border-radius:12px}
+.card .meta{display:flex;gap:12px;margin-top:10px;font-size:12px;color:#6f6f6f}
+.card .meta a{position:relative;z-index:1;color:#8c8c8c;text-decoration:none;border-bottom:1px solid #3a3a3a}
+.card .meta a:hover{color:#fff;border-color:#fff}
+.card.feat{grid-column:1/-1;padding:22px 24px}
+svg{flex:none;margin-top:2px}
+footer{margin-top:56px;font-size:13px;color:#6f6f6f}
+footer a{color:#8c8c8c;text-decoration:none;border-bottom:1px solid #3a3a3a}
+@media (max-width:640px){.grid{grid-template-columns:1fr}.wrap{padding:48px 20px}}
 </style>
 </head>
 <body>
-<div class="box">
-  <div class="k">Case studies</div>
+<div class="wrap">
+  <div class="k">Portfolio</div>
   <h1>dmcataneo</h1>
-  <a class="case" href="voice-agent/full/">
-    <div><b>AI Voice Qualification Agent</b><span>Password protected</span></div>
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-  </a>
+
+  <h2>Case study</h2>
+  <div class="grid">
+    <div class="card feat">
+      <div><b><a class="main" href="voice-agent/full/">AI Voice Qualification Agent</a></b><p>Multi-agent voice system that qualifies every inbound lead within minutes and routes it in the CRM.</p><div class="meta"><span>Password protected</span></div></div>
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+    </div>
+  </div>
+
+  <h2>Interactive tools</h2>
+  <div class="grid">
+    <div class="card"><div><b><a class="main" href="https://dmcataneo.github.io/voice-agent-flow-tester/">Voice agent flow tester</a></b><p>Cost per resolved call, hand-offs, hang-ups and break-even for a voice-agent call flow.</p><div class="meta"><span>JavaScript</span><a href="https://github.com/dmcataneo/voice-agent-flow-tester">Code</a></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://dmcataneo.github.io/courier-supply-models/">Courier supply models</a></b><p>Booked shifts vs open market vs a mix, simulated for one day in a delivery city.</p><div class="meta"><span>JavaScript</span><a href="https://github.com/dmcataneo/courier-supply-models">Code</a></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://dmcataneo.github.io/dispatch-match/">Dispatch match</a></b><p>Pairing vehicles with requests: Hungarian method vs two simple rules.</p><div class="meta"><span>JavaScript</span><a href="https://github.com/dmcataneo/dispatch-match">Code</a></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://dmcataneo.github.io/spain-mortgage-simulator/">Spain mortgage simulator</a></b><p>French amortization, Euribor scenarios, early repayments and purchase taxes by region.</p><div class="meta"><span>JavaScript</span><a href="https://github.com/dmcataneo/spain-mortgage-simulator">Code</a></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://dmcataneo.github.io/spain-rent-vs-buy/">Spain rent vs buy</a></b><p>Rent or buy, province by province, using official rent and appraisal data.</p><div class="meta"><span>JavaScript</span><a href="https://github.com/dmcataneo/spain-rent-vs-buy">Code</a></div></div></div>
+  </div>
+
+  <h2>Code</h2>
+  <div class="grid">
+    <div class="card"><div><b><a class="main" href="https://github.com/dmcataneo/fleet-rebalancing-simulator">Fleet rebalancing simulator</a></b><p>Shared bike and scooter supply with rebalancing policies, demand heatmaps and a Streamlit app.</p><div class="meta"><span>Python</span></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://github.com/dmcataneo/contact-center-staffing-calculator">Contact center staffing</a></b><p>Erlang C sizing with cost scenarios for hiring, productivity and automation.</p><div class="meta"><span>Python</span></div></div></div>
+    <div class="card"><div><b><a class="main" href="https://github.com/dmcataneo/danipay">DaniPay</a></b><p>Simulated payment gateway: Python API, SQLite and tests.</p><div class="meta"><span>Python</span></div></div></div>
+  </div>
+
+  <footer><a href="https://github.com/dmcataneo">github.com/dmcataneo</a></footer>
 </div>
 </body>
 </html>
